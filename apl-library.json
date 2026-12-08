@@ -1,0 +1,20 @@
+{
+  "name": "metergraph",
+  "package": "metergraph",
+  "version": "1.0.0",
+  "title": "مكتبة metergraph — مكتبة metergraph للغة APL للغة APL",
+  "description": "مكتبة metergraph للغة APL. كلمات عربية للغة APL تلف حزمة metergraph.",
+  "entry": "metergraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "metergraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metergraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metergraph"
+}
